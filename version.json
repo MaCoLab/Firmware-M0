@@ -1,5 +1,5 @@
 {
-  "version": "2.1.8",
+  "version": "2.1.9",
   "url": "https://raw.githubusercontent.com/MaCoLab/Firmware-M0/main/fw.bin",
   "notes": "Implementato WiFi Radar, Aggiornato sistema YBB"
 }
